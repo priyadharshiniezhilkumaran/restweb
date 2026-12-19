@@ -1,5 +1,5 @@
 # Ex.05 Complex Problem: Restaurant Website
-## Date:25/11/2026
+## Date:18/12/2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -44,10 +44,9 @@ Homeapp.html
                 background-color: white;
                 border: 1px solid black;
                 padding: 12px 25px;
-                float: right;
                 margin: 20px;
             }
-            .nav a {
+            .nav {
                 margin: 0 25px;
                 font-family: Arial, sans-serif;
                 font-size: 13px;
@@ -143,10 +142,9 @@ foodapp.html
                 background-color: white;
                 border: 1px solid black;
                 padding: 12px 25px;
-                float: right;
                 margin: 20px;
             }
-            .nav a {
+            .nav {
                 margin: 0 25px;
                 font-family: Arial, sans-serif;
                 font-size: 13px;
@@ -263,10 +261,9 @@ Adminapp.html
                 background-color: white;
                 border: 1px solid black;
                 padding: 12px 25px;
-                float: right;
                 margin: 20px;
             }
-            .nav a {
+            .nav {
                 margin: 0 25px;
                 font-family: Arial, sans-serif;
                 font-size: 13px;
@@ -377,7 +374,7 @@ Contactapp.html
                 float: right;
                 margin: 20px;
             }
-            .nav a {
+            .nav {
                 margin: 0 25px;
                 font-family: Arial, sans-serif;
                 font-size: 13px;
@@ -450,12 +447,10 @@ Contactapp.html
 
 
 ## OUTPUT:
-![alt text](<Screenshot (42).png>)
-![alt text](<Screenshot (39).png>)
-![alt text](<Screenshot (38).png>)
-![alt text](<Screenshot (41).png>)
-![alt text](<Screenshot (40).png>)
-
+![alt text](<Screenshot (54).png>)
+![alt text](<Screenshot (51).png>)
+![alt text](<Screenshot (52).png>)
+![alt text](<Screenshot (53).png>)
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
